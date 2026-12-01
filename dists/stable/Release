@@ -2,17 +2,17 @@ Origin: Raven
 Label: Raven
 Suite: stable
 Codename: stable
-Date: Fri, 27 Nov 2026 21:45:35 +0000
+Date: Tue, 01 Dec 2026 19:06:54 +0000
 Architectures: amd64 arm64
 Components: main
 Description: Raven apt repository
 MD5Sum:
- bbe0ead729df1f0b0c883dc019ac97e1             6952 main/binary-amd64/Packages
- 0dc8e501141ce76b1dfb01c82013cdab             1564 main/binary-amd64/Packages.gz
- ff4a3a6ad27fe09fb469d40f4876a511             6952 main/binary-arm64/Packages
- 3533a8f7feda57c98fcacfd06d6c05f2             1568 main/binary-arm64/Packages.gz
+ 9f37a2fcf1b850d2b588bc92ac95add4             7584 main/binary-amd64/Packages
+ 37a3bf302d726575cfaf75d5eb2a5b8f             1667 main/binary-amd64/Packages.gz
+ 81d6172b2a2fe809111ddd882a37684b             7584 main/binary-arm64/Packages
+ 2d3593f5a1d1f7c323068213d581ce44             1668 main/binary-arm64/Packages.gz
 SHA256:
- 8a8cea9d132ae9c197e3b9e2dfa561455f5f2161fc80350c5109bd67903ef596             6952 main/binary-amd64/Packages
- 684da5f642529beca3994bbc065245436507fff17f7a570e020acc9598553c2c             1564 main/binary-amd64/Packages.gz
- a52cc933f074c0e37da62301ff12f277a39f284c6cd535e2574715b9359fabf8             6952 main/binary-arm64/Packages
- 5574e53271e51efe135c4ab75981b0cc19955efedd36ea5c0ba53a62566dafa1             1568 main/binary-arm64/Packages.gz
+ 3b91ca2fa79467474d413c4405ce9f9fa96fa52a33e31fb81b8ec48e00cd30d9             7584 main/binary-amd64/Packages
+ 11f2a386ae82f2085b38c7b538e8e8d67ff2ceacc8b944ec266f30bcd70c4a38             1667 main/binary-amd64/Packages.gz
+ 78dfc39ea621f678818b0a03abe1bd87fedb9554345d78b47cc7f9660d137c31             7584 main/binary-arm64/Packages
+ e2539623c2127bbdcb5fdfc5c092bb2bb556134a33dd708df84be02291274ab0             1668 main/binary-arm64/Packages.gz
