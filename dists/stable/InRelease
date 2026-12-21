@@ -5,24 +5,24 @@ Origin: Raven
 Label: Raven
 Suite: stable
 Codename: stable
-Date: Mon, 21 Dec 2026 16:52:46 +0000
+Date: Mon, 21 Dec 2026 23:54:14 +0000
 Architectures: amd64 arm64
 Components: main
 Description: Raven apt repository
 MD5Sum:
- a824bc5e51eff080ca3a2dcdbd3107bc             8848 main/binary-amd64/Packages
- 69f05117e15fb8022c387914f1c8762f             1876 main/binary-amd64/Packages.gz
- 72d851e660b0af51a6399cf1378a1c3b             8848 main/binary-arm64/Packages
- f20880034ca8434b8e83d7f023f7163d             1882 main/binary-arm64/Packages.gz
+ 71cd1ed16e572d6bdb95c37b80b96dea             9480 main/binary-amd64/Packages
+ 33c9f810aea05f090f6ab6ee5c204013             1983 main/binary-amd64/Packages.gz
+ 025a01b77f33edf8fab236a1dc9641c6             9480 main/binary-arm64/Packages
+ f0fa69ac6b24740a8922a7e317b91bee             1985 main/binary-arm64/Packages.gz
 SHA256:
- ee447cba78416fca146ec82e054ee907887d70afbd125148e839628e980a13db             8848 main/binary-amd64/Packages
- d611698f0ac8f9ff77d9977962dd275f849776f1983e8bef99256b441dd52c66             1876 main/binary-amd64/Packages.gz
- 2245a746dc16f2afc632d18ad7c7cfb5b6bc0d1e07ab5b380355f0df194050b0             8848 main/binary-arm64/Packages
- b2eada3da4ad0ee2dc4c885ca7bec9f0b4529725529ab50a788e748c265a9592             1882 main/binary-arm64/Packages.gz
+ 6f45a143b5a08ec754a6e8171c4267fed814819af42c41db60a7edcfc5a933a4             9480 main/binary-amd64/Packages
+ 1b1bd1c1aaccea0c2159ff48c8f69cc95e073fb1287e6901688418db0442753b             1983 main/binary-amd64/Packages.gz
+ 7de94b06430f2886547e110e84dbe7be8b3644710c1235fdb5da626f3c2f0874             9480 main/binary-arm64/Packages
+ 5ed43b59c849078cfedca7e8a1767b71cd52273fa17eb8288e91336da2d53d8c             1985 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQph0dkq6AFG+12v/q2eaL+3PyDRAUCaylZXgAKCRC2eaL+3PyD
-RMjVAQDemNFMgxBRCMtfhAh+TWLgE1JNiu3HNHq+v/8EQhRHhAEA7TkvHHMrEgGN
-J9DvJpd0gYlK/q4xUBubqGAdAt6lPww=
-=kTNo
+iHUEARYKAB0WIQQph0dkq6AFG+12v/q2eaL+3PyDRAUCaym8JgAKCRC2eaL+3PyD
+RGg7APwPm1EsZU8toT1M9bXWJvSHv7gz11RhZaMuXclwD7WkJQD/bYBxLCGX7hgI
+ZbGo1vUd4soQ9qYF/j5mxxax58Sx7Qk=
+=l2Wf
 -----END PGP SIGNATURE-----
