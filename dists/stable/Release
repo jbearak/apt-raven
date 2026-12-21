@@ -2,17 +2,17 @@ Origin: Raven
 Label: Raven
 Suite: stable
 Codename: stable
-Date: Tue, 15 Dec 2026 17:58:05 +0000
+Date: Mon, 21 Dec 2026 16:52:46 +0000
 Architectures: amd64 arm64
 Components: main
 Description: Raven apt repository
 MD5Sum:
- a98abd58670a9c80a346a1721add0035             8216 main/binary-amd64/Packages
- b593da17b1aaa41edd5b7c0e57176bca             1771 main/binary-amd64/Packages.gz
- e1f593cc07f53d862e84bf85c5a75fd4             8216 main/binary-arm64/Packages
- 193371bb687c0ca87163ac6cbf3cc02f             1774 main/binary-arm64/Packages.gz
+ a824bc5e51eff080ca3a2dcdbd3107bc             8848 main/binary-amd64/Packages
+ 69f05117e15fb8022c387914f1c8762f             1876 main/binary-amd64/Packages.gz
+ 72d851e660b0af51a6399cf1378a1c3b             8848 main/binary-arm64/Packages
+ f20880034ca8434b8e83d7f023f7163d             1882 main/binary-arm64/Packages.gz
 SHA256:
- 4b30fe341a881cd42112f8241010e7a27f93b0a24f05651ab11bf82769814c17             8216 main/binary-amd64/Packages
- 72c13b689d544c822f7ae8529ddf089c0e9c009ddec78b3c6890be2033213c8b             1771 main/binary-amd64/Packages.gz
- 272ec05e3663aa5d106b16302a954ae1408446b06d982fde8074befa062ee0f2             8216 main/binary-arm64/Packages
- d5cdd150794665d5affb1a19da723aeabdece7d2c6a79844b304f4d343e98c4e             1774 main/binary-arm64/Packages.gz
+ ee447cba78416fca146ec82e054ee907887d70afbd125148e839628e980a13db             8848 main/binary-amd64/Packages
+ d611698f0ac8f9ff77d9977962dd275f849776f1983e8bef99256b441dd52c66             1876 main/binary-amd64/Packages.gz
+ 2245a746dc16f2afc632d18ad7c7cfb5b6bc0d1e07ab5b380355f0df194050b0             8848 main/binary-arm64/Packages
+ b2eada3da4ad0ee2dc4c885ca7bec9f0b4529725529ab50a788e748c265a9592             1882 main/binary-arm64/Packages.gz
