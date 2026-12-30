@@ -5,24 +5,24 @@ Origin: Raven
 Label: Raven
 Suite: stable
 Codename: stable
-Date: Tue, 29 Dec 2026 03:44:50 +0000
+Date: Wed, 30 Dec 2026 15:20:54 +0000
 Architectures: amd64 arm64
 Components: main
 Description: Raven apt repository
 MD5Sum:
- 741efc34ce9ad1e4c9e827f41ad2a250            10744 main/binary-amd64/Packages
- 7529e01a81705fe9d228f49cc4be38f4             2192 main/binary-amd64/Packages.gz
- 0854329936f2e905181fc6965662afad            10744 main/binary-arm64/Packages
- c458a5797acc8eb83b6a215bc28b9154             2190 main/binary-arm64/Packages.gz
+ 51c27f06189bf09b083a4e75493f5657            11376 main/binary-amd64/Packages
+ aec3d1b97eb5ac0422ff500ff3e99734             2293 main/binary-amd64/Packages.gz
+ 6d88672ffb4f35d2da493ef82a51c059            11376 main/binary-arm64/Packages
+ 4c33d2e276aa5326e72150e87dd76d00             2290 main/binary-arm64/Packages.gz
 SHA256:
- 86405d165539ce9748ef1ecd7a5e4da185d64a3eaaa8a56bf502d3936dfc5425            10744 main/binary-amd64/Packages
- 270ac306c39d4fcf3bf23a20b6c0ccab23f54c02f03a720696830ad719ed9fcc             2192 main/binary-amd64/Packages.gz
- 3afea96072fe3d0ab5ccf98597836f7aa0a6829b140a5182a223dbee3552fa0e            10744 main/binary-arm64/Packages
- 1ef470e39c3268db55e82feff0e5ce264072fa47c2424316edb8000f2d3713b5             2190 main/binary-arm64/Packages.gz
+ 3fcc8453173907fe8f2bee9d61093ad90b9325bfe91c8d487d4e6a93147f8690            11376 main/binary-amd64/Packages
+ c17407d6c2d6347e6dc28f8c3155756a414ffdfce5d89018f6c81773d00ce213             2293 main/binary-amd64/Packages.gz
+ 94144384ec4f3b611f8a1af20cdbec2d4b24e44b38c708c55705da8259b7555c            11376 main/binary-arm64/Packages
+ 7a6f79367beabf56a7015c103e9b5d34ea11c959870444e06b576b51292f6b04             2290 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQph0dkq6AFG+12v/q2eaL+3PyDRAUCazMssgAKCRC2eaL+3PyD
-RO7VAQDLbanWgMitxRWxHOBG9Go+m5Xi6xpFCuay4badZD/hDwEA5N4fmBgl8qbL
-fZGB7iDneK3wh7L33Qe30PMSi6c7Lgg=
-=eqbG
+iHUEARYKAB0WIQQph0dkq6AFG+12v/q2eaL+3PyDRAUCazUhVwAKCRC2eaL+3PyD
+RF+6AP49kOGqeJ6mTx7E1uKiNbwneiqQZ+0jhleZHHJzNMyA+gD7BV/2dYPTOnbL
+Knoaltz6YY8BGow/wXLs/mNsGDPP6gU=
+=GPQo
 -----END PGP SIGNATURE-----
