@@ -322,3 +322,21 @@ Description: Static analyzer and language server for R
  Raven resolves R scope statically for editor language intelligence and
  headless CI checks.
 
+Package: raven
+Version: 0.30.0-1
+Architecture: amd64
+Maintainer: Jonathan Marc Bearak <jonathan@bearak.net>
+Installed-Size: 29364
+Depends: ca-certificates, curl, libc6 (>= 2.34)
+Filename: pool/main/r/raven/raven_0.30.0-1_amd64.deb
+Size: 7889348
+MD5sum: 215c291bd83981910e3d351d56a3fd09
+SHA1: 50a94652dd4941d8099e106ba6fd1722d2885172
+SHA256: 7d63c4ce20d3ecff53324b2fbb0ec9ca93de453c9d32c88c3af3395303102a05
+Section: devel
+Priority: optional
+Homepage: https://github.com/jbearak/raven
+Description: Static analyzer and language server for R
+ Raven resolves R scope statically for editor language intelligence and
+ headless CI checks.
+
